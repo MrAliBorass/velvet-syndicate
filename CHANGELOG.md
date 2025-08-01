@@ -4,3 +4,4 @@
 - 2025-07-30: wire up wallet connect
 - 2025-07-30: add CI workflow
 - 2025-08-01: tweak gas limits in config
+- 2025-08-01: improve error handling in deploy script
