@@ -5,3 +5,4 @@
 - 2025-07-30: add CI workflow
 - 2025-08-01: tweak gas limits in config
 - 2025-08-01: improve error handling in deploy script
+- 2025-08-01: add initial project scaffold
