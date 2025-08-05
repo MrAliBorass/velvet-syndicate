@@ -7,3 +7,4 @@
 - 2025-08-01: improve error handling in deploy script
 - 2025-08-01: add initial project scaffold
 - 2025-08-03: update license headers
+- 2025-08-05: style landing page
