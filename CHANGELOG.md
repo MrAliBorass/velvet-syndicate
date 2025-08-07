@@ -9,3 +9,4 @@
 - 2025-08-03: update license headers
 - 2025-08-05: style landing page
 - 2025-08-05: add collection config
+- 2025-08-07: fix mint logic edge case
