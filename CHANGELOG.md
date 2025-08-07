@@ -11,3 +11,4 @@
 - 2025-08-05: add collection config
 - 2025-08-07: fix mint logic edge case
 - 2025-08-07: clean up unused imports
+- 2025-08-07: wire up wallet connect
